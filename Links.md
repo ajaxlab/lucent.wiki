@@ -20,3 +20,7 @@
 * [Create `Intersection` algorithm trait](https://github.com/georust/geo/issues/80)
 * [How do I combine complex polygons?](https://stackoverflow.com/questions/2667748/how-do-i-combine-complex-polygons)
 * [Googled 'polygon add subtraction algorithm'](https://www.google.co.kr/search?biw=1920&bih=948&tbm=isch&sa=1&ei=W3DlW6H3Bcr08QX6rLrABw&q=polygon+add+subtraction+algorithm&oq=polygon+add+subtraction+algorithm&gs_l=img.3...3573.12268.0.12569.14.14.0.0.0.0.225.2137.0j8j4.12.0....0...1c.1.64.img..2.5.933...0i7i30k1j0i8i7i30k1j0i24k1.0.aYxTtqWcLfM)
+
+## Boundary Extraction
+
+* [Boundary Extraction](https://www.slideshare.net/maria_akther/boundary-extraction)
