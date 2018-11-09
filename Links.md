@@ -1,5 +1,9 @@
 # Links
 
+## Apps
+
+* [fotor.com](https://www.fotor.com)
+
 ## General
 
 * [Raster graphics](https://en.wikipedia.org/wiki/Raster_graphics)
