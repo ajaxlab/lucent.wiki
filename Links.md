@@ -2,6 +2,7 @@
 
 ## Apps
 
+* [Googled 'Instant Image Editor'](https://www.google.co.kr/search?q=Instant+Image+Editor&oq=Instant+Image+Editor&aqs=chrome..69i57.503j0j7&sourceid=chrome&ie=UTF-8)
 * [fotor.com](https://www.fotor.com)
 
 ## General
