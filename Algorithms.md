@@ -23,5 +23,8 @@ void ctx.fill(path[, fillRule = 'nonzero' | 'evenodd']);
 
 ![image](https://user-images.githubusercontent.com/11723334/48259105-53dd4600-e45a-11e8-95fd-849b2a5382b6.png)
 
+### Examples
+
+![image](https://user-images.githubusercontent.com/11723334/48260091-8c325380-e45d-11e8-9431-935f59681af6.png)
 
 
