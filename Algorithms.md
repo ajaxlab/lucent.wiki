@@ -11,6 +11,7 @@ void ctx.fill(path[, fillRule = 'nonzero' | 'evenodd']);
 
 * https://www.slideshare.net/kumar_vic/comp175-04regionfilling
 * [region-filling.pdf](https://github.com/ajaxlab/lucent/files/2565444/comp175-04-region-filling-150603132446-lva1-app6892.pdf)
+* [Point Inside a Polygon](http://cgatglance.blogspot.com/2012/05/odd-even-rule-for-polygon.html)
 
 ### None-zero Winding Number Rule
 
