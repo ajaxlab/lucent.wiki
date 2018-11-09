@@ -142,6 +142,22 @@ ctx.fill();
 ctx.stroke();
 ```
 
+### [Fill](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/fill) && [Stroke](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/stroke)
+
+```js
+void ctx.fill([fillRule]);
+void ctx.fill(path[, fillRule = 'nonzero' | 'evenodd']);
+```
+
+> Fills the current or given path with the current fill style using a filling rule.
+
+```js
+void ctx.stroke();
+void ctx.stroke(path);
+```
+
+> Strokes the current or given path with the current stroke style using the non-zero winding rule.
+
 ## Cliping Region
 
 * By default, the clipping region is the size of
@@ -177,4 +193,3 @@ the canvas
     * Normal : 50%
     * Black : 0%
 
-    
