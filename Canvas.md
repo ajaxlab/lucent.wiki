@@ -124,6 +124,18 @@ void ctx.rect(x, y, width, height);
 > Creates a path for a rectangle at position (x, y) with a size that is determined by width and height. Those four points are connected by straight lines and the sub-path is marked as closed.
 
 ```js
+void ctx.moveTo(x, y);
+```
+
+> Begins a new sub-path at the point specified by the given (x, y) coordinates.
+
+```js
+void ctx.lineTo(x, y);
+```
+
+> Connects the last point in the sub-path to the x, y coordinates with a straight line (but does not actually draw it). If there are no subpaths in the current path, this method acts as moveTo()
+
+```js
 void ctx.closePath();
 ```
 
@@ -157,6 +169,17 @@ void ctx.stroke(path);
 ```
 
 > Strokes the current or given path with the current stroke style using the non-zero winding rule.
+
+```js
+context.beginPath();
+context.arc(200, 200, 250, 0, Math.PI * 2, false); // CW
+context.arc(200, 200, 150, 0, Math.PI * 2, true); // CCW
+context.arc(200, 200, 100, 0, Math.PI * 2, false); // CW
+context.fill();
+context.stroke();
+```
+
+> Cutout with arc's winding directions.
 
 ## Cliping Region
 
