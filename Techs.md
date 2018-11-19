@@ -3,6 +3,7 @@
 ## Performances
 
 * OffscreenCanvas (if possible)
+  * Bitmap Operations
 * Layered Canvas
   * Feedback Layer
     * Draws Selection, Selection Handle, Selection Area
