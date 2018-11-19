@@ -3,7 +3,16 @@
 ## Performances
 
 * OffscreenCanvas (if possible)
-
+* Layered Canvas
+  * Feedback Layer
+  * Upper Layers Cache
+    * merged layers above the active layer
+    * make cache on layerOrder, layerChange event
+  * Active Layer
+    * User's working layer
+  * Lower Layers Cache
+    * merged layers below the active layer
+    * make cache on layerOrder, layerChange event
 ## UI
 
 * Custom Cursor
