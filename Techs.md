@@ -2,7 +2,7 @@
 
 ## Performances
 
-* OffscreenCanvas
+* OffscreenCanvas with worker
   * if possible
   * Bitmap Operations
 * Layered Canvas
