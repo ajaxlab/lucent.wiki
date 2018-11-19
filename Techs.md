@@ -5,6 +5,7 @@
 * OffscreenCanvas (if possible)
 * Layered Canvas
   * Feedback Layer
+    * Draws Selection, Selection Handle, Selection Area
   * Upper Layers Cache
     * merged layers above the active layer
     * make cache on layerOrder, layerChange event
